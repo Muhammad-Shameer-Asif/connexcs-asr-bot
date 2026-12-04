@@ -1,0 +1,20 @@
+{
+  "name": "connexcs-asr-bot",
+  "version": "1.0.0",
+  "description": "Free 24/7 ConnexCS ASR monitor with WhatsApp alerts via Baileys",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "test-api": "node src/index.js --test-api",
+    "test-wa": "node src/index.js --test-wa"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
