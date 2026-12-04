@@ -1,3 +1,4 @@
+
 # ConnexCS 24/7 ASR WhatsApp Alert Bot (100% Free)
 
 Monitors **all active customers** in ConnexCS and automatically sends a WhatsApp message to **`+92 347 0106117`** whenever any customer's **ASR drops below 10%** (with smart anti-spam filters).
@@ -76,3 +77,6 @@ Open **Command Prompt** or **PowerShell** inside `C:\connexcs-asr-bot`:
    pm2 save
    ```
    To view live logs anytime: `pm2 logs connexcs-asr-bot`
+=======
+# connexcs-asr-bot
+Free ConnexCS ASR monitor with WhatsApp alerts for VoIP carriers, built with Node.js.
